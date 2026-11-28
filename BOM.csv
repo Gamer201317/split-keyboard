@@ -20,4 +20,7 @@ shipping aliexpres,Shipping,1,5.44,29.68,"https://www.aliexpress.com/p/trade/con
 jlcpcb,Shipping,1,15.23,15.23,https://jlcpcb.com/,jlcpcb,Grant,shipping
 tax aliexpres,Tax or fee,1,24.35,24.35,"https://www.aliexpress.com/p/trade/confirm.html?availableProductShopcartIds=30016253849919,30016253865162,30016238288220,30016187216893&aeOrderFrom=main_shopcart&intentionalPayMethod=&curPageLogUid=1795877459347_AMKzjd&spm=a2g0o.cart.0.0",aliexpress,Grant,the eu tax is very bad
 tax jlcpcb,Tax or fee,1,13.10,13.10,https://jlcpcb.com/,jlcpcb,Grant,tax en customs duties
-Total,,,,188.45,,,,
+YAGEO RC0603FR-07330RL resistor,Part,100,0.0023,0.23,https://www.lcsc.com/product-detail/C105881.html,lcsc,Grant,the resistor for the leds
+lcsc shipping,Shipping,1,12.05,12.05,https://www.lcsc.com/checkout,lcsc,Grant,lcsc shipping
+lcsc tax,Tax or fee,1,20.00,20.00,https://www.lcsc.com/checkout,lcsc,Grant,lscs tax
+Total,,,,220.73,,,,
