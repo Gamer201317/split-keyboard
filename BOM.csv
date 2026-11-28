@@ -11,8 +11,8 @@ usb extender,Part,2,3.14,6.28,https://nl.aliexpress.com/item/1005008425168238.ht
 keyboard pads,Part,1,9.99,9.99,https://www.amazon.nl/gp/product/B0CWGJRZLP/ref=ox_sc_act_title_4?smid=A22GHGFVCKW2UP&th=1,amazon,Grant,better sound
 brass inserts,Part,1,8.69,8.69,https://www.amazon.nl/gp/product/B0G1H5QBSF/ref=ox_sc_act_title_5?smid=A3CL7XI73GCBV0&psc=1,amazon,Grant,to screw evrything in
 space keycaps,Part,1,6.09,6.09,https://nl.aliexpress.com/item/1005007585281697.html?spm=a2g0o.cart.0.0.387261d7QlT3bM&mp=1&pdp_npi=6%40dis%21EUR%21EUR+6.78%21EUR+6.09%21%21EUR+5.97%21%21%21%400b15832917957881696614590e0e5b%2112000041398778703%21ct%21NL%217559597705%21%211%210%21&gatewayAdapt=glo2nld,aliexpress,Grant,"the keycaps set does not include 2,75 u spaces"
-pcb left,Part,1,12.90,12.90,https://jlcpcb.com/,jlcpcb,Grant,the left pcb
-pcb right,Part,1,12.20,12.20,https://jlcpcb.com/,jlcpcb,Grant,the right pcb
+pcb left,Part,1,12.90,12.90,https://cart.jlcpcb.com/quote?stencilLayer=2&stencilWidth=100&stencilLength=100&stencilCounts=5&plateType=1,jlcpcb,Grant,the left pcb
+pcb right,Part,1,12.20,12.20,https://cart.jlcpcb.com/quote?rand=0.6012245261858002,jlcpcb,Grant,the right pcb
 SK6812MINI-E,Part,90,0.0601,5.41,https://www.lcsc.com/product-detail/C5149201.html,lcsc,Grant,the leds
 1N4148TR,Part,100,0.0159,1.59,https://www.lcsc.com/product-detail/C84410.html,lcsc,Grant,the diodes
 shipping amazon,Shipping,1,5.50,5.50,https://www.amazon.nl/cart?ref_=ox_ewc_ret_gtc_dsk_nl,amazon,Grant,shipping
