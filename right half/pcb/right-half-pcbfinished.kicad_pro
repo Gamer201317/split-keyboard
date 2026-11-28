@@ -1,0 +1,1296 @@
+{
+  "board": {
+    "3dviewports": [],
+    "design_settings": {
+      "defaults": {
+        "apply_defaults_to_fp_barcodes": false,
+        "apply_defaults_to_fp_dimensions": false,
+        "apply_defaults_to_fp_fields": false,
+        "apply_defaults_to_fp_shapes": false,
+        "apply_defaults_to_fp_text": false,
+        "board_outline_line_width": 0.05,
+        "copper_line_width": 0.2,
+        "copper_text_italic": false,
+        "copper_text_size_h": 1.5,
+        "copper_text_size_v": 1.5,
+        "copper_text_thickness": 0.3,
+        "copper_text_upright": false,
+        "courtyard_line_width": 0.05,
+        "dimension_precision": 4,
+        "dimension_units": 3,
+        "dimensions": {
+          "arrow_length": 1270000,
+          "extension_offset": 500000,
+          "keep_text_aligned": true,
+          "suppress_zeroes": true,
+          "text_position": 0,
+          "units_format": 0
+        },
+        "fab_line_width": 0.1,
+        "fab_text_italic": false,
+        "fab_text_size_h": 1.0,
+        "fab_text_size_v": 1.0,
+        "fab_text_thickness": 0.15,
+        "fab_text_upright": false,
+        "other_line_width": 0.1,
+        "other_text_italic": false,
+        "other_text_size_h": 1.0,
+        "other_text_size_v": 1.0,
+        "other_text_thickness": 0.15,
+        "other_text_upright": false,
+        "pads": {
+          "drill": 0.8,
+          "height": 1.27,
+          "width": 1.27
+        },
+        "silk_line_width": 0.1,
+        "silk_text_italic": false,
+        "silk_text_size_h": 1.0,
+        "silk_text_size_v": 1.0,
+        "silk_text_thickness": 0.1,
+        "silk_text_upright": false,
+        "zones": {
+          "border_display_style": 2,
+          "border_hatch_pitch": 0.5,
+          "corner_radius": 0.0,
+          "corner_smoothing": 0,
+          "fill_mode": 0,
+          "hatch_gap": 1.5,
+          "hatch_orientation": 0.0,
+          "hatch_smoothing_level": 0,
+          "hatch_smoothing_value": 0.1,
+          "hatch_thickness": 1.0,
+          "min_clearance": 0.5,
+          "min_island_area": 10.0,
+          "min_thickness": 0.25,
+          "pad_connection": 1,
+          "remove_islands": 0,
+          "thermal_relief_gap": 0.5,
+          "thermal_relief_spoke_width": 0.5
+        }
+      },
+      "diff_pair_dimensions": [],
+      "drc_exclusions": [
+        [
+          "copper_edge_clearance|104833000|48069000|db535997-4095-4e18-a962-5181ad6f59b2|e4e72f04-51f2-41a1-8562-17aa619bd36b",
+          ""
+        ],
+        [
+          "copper_edge_clearance|104833000|49159000|370f99cb-455a-4760-852c-c3ccb72e359b|9a190b60-e094-47f1-9323-be3a77a294cc",
+          ""
+        ],
+        [
+          "copper_edge_clearance|105620000|66955000|18c01cc7-3858-405d-8afa-cd15c2b8bd2a|c0e2d41c-9ddf-426f-a61b-347bddd26b07",
+          ""
+        ],
+        [
+          "copper_edge_clearance|105620000|68045000|4dac415f-7724-475b-ba67-7abc8e67d233|99c45309-e78b-43e6-b636-40236179964e",
+          ""
+        ],
+        [
+          "copper_edge_clearance|105850000|105425000|ffcee44e-f704-4dbf-b13e-bc8af9bed867|78eaac93-331d-44d3-bb56-d1f528126d4e",
+          ""
+        ],
+        [
+          "copper_edge_clearance|105850000|106515000|b2b7bfaf-2cc1-48de-b047-7b745b6442c6|97496bd1-f302-47e7-bc2c-91a221d1e9e4",
+          ""
+        ],
+        [
+          "copper_edge_clearance|109343000|48069000|5dc6331e-dfe4-46f1-b24c-7df7c9492205|83e4e86f-3034-4f44-b0d2-ca5f520e7e94",
+          ""
+        ],
+        [
+          "copper_edge_clearance|109343000|49159000|d6b6301c-e2cb-4262-93f4-abc2f0594047|c2280928-935c-4b72-a6b7-d87e1e1e8e0a",
+          ""
+        ],
+        [
+          "copper_edge_clearance|109914870|104938011|e4f9e225-27e4-4af1-bad2-4c725c0016ef|02f9b956-ec4d-4aff-8b8c-1181312d0df0",
+          ""
+        ],
+        [
+          "copper_edge_clearance|110130000|66955000|62df81d4-217e-4416-bab2-51ce69020fd8|e52dbe9e-c9e8-4b70-b5a6-51135c240474",
+          ""
+        ],
+        [
+          "copper_edge_clearance|110130000|68045000|d1ada1cd-2c92-4fb6-b606-37eccd93ebfb|27156bd2-02e8-4e0f-8140-0e5d6a145dcc",
+          ""
+        ],
+        [
+          "copper_edge_clearance|110360000|106515000|cbf6c6f4-4354-4c2d-ad9c-bfb0634c42fa|afaadbdb-9e74-4836-89de-93e83315fa6c",
+          ""
+        ],
+        [
+          "copper_edge_clearance|110620000|123945000|7f7aa88b-6f70-4cac-b508-7c867dcbc5a1|eff99ea8-b212-4bbf-8560-2bc2be615548",
+          ""
+        ],
+        [
+          "copper_edge_clearance|110620000|125035000|7c9d8c7b-57c7-42a8-923b-2bd23f9b0564|51ea531f-2f3c-4255-8941-3a4f087e5904",
+          ""
+        ],
+        [
+          "copper_edge_clearance|112745000|143005000|2161a964-7e8a-4c87-b7f2-896ab22df907|e0b126fa-d35d-4b28-aeea-b2f10d243d2a",
+          ""
+        ],
+        [
+          "copper_edge_clearance|112745000|144095000|da1d0859-f687-4bd3-96f8-f7a194366d94|e33ba066-bc88-4fc8-9cc6-26d54ea88225",
+          ""
+        ],
+        [
+          "copper_edge_clearance|114308000|86219000|e93d51c7-c31e-410c-92af-3edc12a2f09c|baf2d763-0bf4-40d0-9d23-e1cd99cdad08",
+          ""
+        ],
+        [
+          "copper_edge_clearance|114308000|87309000|0304e6a4-3072-4af2-887f-2eeec1d55ed5|82e186d8-3a5d-4211-87a0-729944eb3131",
+          ""
+        ],
+        [
+          "copper_edge_clearance|114684870|125521988|5cde6ed3-191c-4842-967d-6673fd1cfced|9cd7400e-61df-43f0-a2d2-3e4d98cf9b6b",
+          ""
+        ],
+        [
+          "copper_edge_clearance|115130000|123945000|3ab68688-b5e5-4406-a405-61d0e7035e6d|95c1186a-9362-40c4-9fe9-a3a4350464ba",
+          ""
+        ],
+        [
+          "copper_edge_clearance|117255000|143005000|05638c68-ac8e-4c4f-97fa-004345e894a1|1d0053cc-c361-403c-aec4-d13b8f791bc0",
+          ""
+        ],
+        [
+          "copper_edge_clearance|117255000|144095000|15d21ecf-b35c-46f2-9f0e-28e921acb9be|d3140c5d-90a3-4d0e-bb27-5221abe6d5ea",
+          ""
+        ],
+        [
+          "copper_edge_clearance|118818000|86219000|d6a110c7-cf63-46d4-928a-409e347f7322|1d57254a-bfdb-47a2-b405-d98e470d57b8",
+          ""
+        ],
+        [
+          "copper_edge_clearance|118818000|87309000|a7c43c35-77d2-4001-8fc3-05ef7913b8c2|5e55bcd9-b831-4b2d-8d63-8c33b84c5d97",
+          ""
+        ],
+        [
+          "copper_edge_clearance|124158000|48119000|303d9512-e250-4f7a-944c-3a29ce860b58|79a854b9-eb51-4640-a9c8-a798527cfea3",
+          ""
+        ],
+        [
+          "copper_edge_clearance|124158000|49209000|8782bc80-16f1-45a6-bd03-948c2429c339|929ebd3a-3ccf-434e-b4ca-49f88c10ffd4",
+          ""
+        ],
+        [
+          "copper_edge_clearance|124650000|105325000|d9831cfb-b7ee-4553-ba31-cfca9430d9d0|03b42094-5db6-4408-a8f5-ebe062fb6cbd",
+          ""
+        ],
+        [
+          "copper_edge_clearance|124650000|106415000|4e78cd2d-fcc2-411d-b816-32e9c799766e|da922437-7c43-43a9-b4ac-95062e9d29d5",
+          ""
+        ],
+        [
+          "copper_edge_clearance|124720000|67055000|659911e5-2dae-4e7d-a1de-13fb000d53a3|f90dd200-1d9d-45a2-a5ab-d190e9a1c3fc",
+          ""
+        ],
+        [
+          "copper_edge_clearance|125231066|68456655|cdcfe7cd-b65d-42d0-ab3f-99527ab3eec3|63a13085-8499-4ff2-9bd0-386e07edf446",
+          ""
+        ],
+        [
+          "copper_edge_clearance|128668000|48119000|0b6f22e3-1f9e-4bb9-b5be-846ee04ec58c|be014be5-8f68-491b-b54b-ba70d22c1cc7",
+          ""
+        ],
+        [
+          "copper_edge_clearance|128668000|49209000|a3384861-f1ff-49e4-9593-185e20bd4a13|82fa10dd-69d7-4d32-bc64-b29cd5baff9c",
+          ""
+        ],
+        [
+          "copper_edge_clearance|129160000|105325000|cef2cf57-9b51-4bce-b637-44ce87192c00|845c2d38-88ea-4a64-a27e-bcabc87bd3b7",
+          ""
+        ],
+        [
+          "copper_edge_clearance|129160000|106415000|b4e48e45-fe5e-493f-9c45-22e8816ad3b8|b75a925b-dc8a-4f2f-9036-0bbd7059314c",
+          ""
+        ],
+        [
+          "copper_edge_clearance|129230000|67055000|74f02301-03fa-479c-bfd7-55dc32bdff6c|4a7b146d-ab44-4231-836a-33a2cb204d34",
+          ""
+        ],
+        [
+          "copper_edge_clearance|129230000|68145000|0b8c6257-9191-4a79-9bfa-07612e1c1f5b|cd86da8f-e7a7-4699-88f9-3f13e86b4849",
+          ""
+        ],
+        [
+          "copper_edge_clearance|130406066|123583345|96831d5b-c11d-447f-a6a0-4ecb1b63c9b6|14c7e938-5c27-4228-bd32-be59bf7f50d8",
+          ""
+        ],
+        [
+          "copper_edge_clearance|130406066|125296655|807b11a5-c1aa-4044-8c4f-6590212c66b4|cf78f3b9-190e-4119-90d0-77bafb19bb36",
+          ""
+        ],
+        [
+          "copper_edge_clearance|133433000|86169000|d8e29192-247b-4041-b32d-4142bcc8fd46|2ba75af8-78eb-44e2-85ef-4c3a131c49b2",
+          ""
+        ],
+        [
+          "copper_edge_clearance|133433000|87259000|09c196c4-73ea-4a0a-a6d5-570685af3aa7|9e205bac-8257-44de-835e-5874c94711ba",
+          ""
+        ],
+        [
+          "copper_edge_clearance|134405000|123895000|d3bd422d-509c-4d0a-971c-3c44d9b877ab|f5d808b8-f1a4-4d1a-9e78-fe1a426ee834",
+          ""
+        ],
+        [
+          "copper_edge_clearance|134405000|124985000|2c9122b2-d5ed-418b-8ced-da9f96a319ad|010bbd6f-d282-428b-a13f-c994db3736cc",
+          ""
+        ],
+        [
+          "copper_edge_clearance|137943000|86169000|d1362553-feed-4d77-a282-36e7288946e3|269e4bd7-16e5-49c9-b290-cd784d66474b",
+          ""
+        ],
+        [
+          "copper_edge_clearance|137943000|87259000|7ec51f89-b452-4575-9203-047f3dfc86e9|56928f84-a1f6-4d80-bc6d-01cb0c361109",
+          ""
+        ],
+        [
+          "copper_edge_clearance|143333000|48169000|ec861eaf-7663-4978-ab11-7b301edeb9d3|205df804-87e6-4dfc-bf59-5612a2ec25ba",
+          ""
+        ],
+        [
+          "copper_edge_clearance|143333000|49259000|be6af19e-79e3-4b1a-b93e-696593f5837d|eb979c94-8e95-42f0-8828-621867050fbe",
+          ""
+        ],
+        [
+          "copper_edge_clearance|143625000|105175000|799b42f9-fac2-404c-9b5d-f19014562394|bcfd834c-0de2-4e62-88a2-d039f56628f2",
+          ""
+        ],
+        [
+          "copper_edge_clearance|143625000|106265000|5a90081e-494a-407a-84d0-465c1c837438|d96ed390-3027-4aea-a93d-0238bb4d2407",
+          ""
+        ],
+        [
+          "copper_edge_clearance|143845000|67005000|9b7a295b-f049-44a6-9bfd-b5fd746393e0|7f6e632c-5236-432a-b4b3-d0a64d623d2f",
+          ""
+        ],
+        [
+          "copper_edge_clearance|143845000|68095000|df6ef075-f327-4ce8-87f2-b9eb9610a583|64dfdeda-fb79-4a97-9919-4ba0064c114d",
+          ""
+        ],
+        [
+          "copper_edge_clearance|147843000|48169000|8360f02d-c8c0-482b-b14b-5b397cb03e63|08f05783-13da-477e-91dd-cccfa1587a75",
+          ""
+        ],
+        [
+          "copper_edge_clearance|147843000|49259000|6631ef10-a7d0-4208-97d4-ce484473dda1|6b208b05-f509-4649-b598-343531811a88",
+          ""
+        ],
+        [
+          "copper_edge_clearance|148135000|105175000|41541df7-62b6-4245-8877-37de0272d1fe|4fcad538-23d9-4b4f-8c87-d88aba734f18",
+          ""
+        ],
+        [
+          "copper_edge_clearance|148135000|106265000|0c8b40a7-c35b-49ee-a670-442ce158e19b|05336e96-3473-4823-9883-ad6f272137dd",
+          ""
+        ],
+        [
+          "copper_edge_clearance|148355000|67005000|27375fd6-e973-4869-8345-bbab7a4f148b|c7299cd4-b052-4248-98b1-a5614a2d741f",
+          ""
+        ],
+        [
+          "copper_edge_clearance|148355000|68095000|4f79b73d-2623-40ba-9f42-98b5b5b6c737|3bb61e00-d8bf-42c2-be86-e8adfb234541",
+          ""
+        ],
+        [
+          "copper_edge_clearance|148570000|142805000|4f64b569-9069-4694-9d15-ce4cf3fa036a|c2986452-622e-4aa6-bce5-3b1111df6aff",
+          ""
+        ],
+        [
+          "copper_edge_clearance|148570000|143895000|60570e9b-8d46-42c8-bca2-311262fe4575|d33fe789-5b6a-42e5-ae9e-f646cf01c742",
+          ""
+        ],
+        [
+          "copper_edge_clearance|149140129|123908011|410f8d30-6874-4705-a4d8-12e95b63320e|584112ad-4eff-4e50-9277-e82b071daa86",
+          ""
+        ],
+        [
+          "copper_edge_clearance|149140129|125971988|f182d370-068d-45be-b42a-e3dbce23041d|7f5ebaa5-7720-4824-8b5d-33f3c1819835",
+          ""
+        ],
+        [
+          "copper_edge_clearance|152433000|86169000|e06326fb-28a8-4806-8348-4de451733b89|a8d1ce1a-9251-42d0-a331-0000be4e7e25",
+          ""
+        ],
+        [
+          "copper_edge_clearance|152759870|123908011|664b2d44-334f-475f-8070-6eb204396b92|4caecdd6-92da-4741-acf2-aea7039648eb",
+          ""
+        ],
+        [
+          "copper_edge_clearance|152759870|125971988|577efb9e-da19-4872-96ec-44f9df5a623b|448dfde7-409d-4ce4-9db4-ad0c196940d0",
+          ""
+        ],
+        [
+          "copper_edge_clearance|152878129|87745988|a6b7bc2c-31e0-4adb-ade4-ae33964b69d4|973d6ce5-a509-41aa-a5da-e31539dc9c8a",
+          ""
+        ],
+        [
+          "copper_edge_clearance|153080000|142805000|db677d6c-cbc8-4a2d-baa4-e497e0f42e7a|3d3553fa-905a-41f9-876f-c5ad784dfac0",
+          ""
+        ],
+        [
+          "copper_edge_clearance|153080000|143895000|4a96df76-0f04-4030-87cb-f18981360c5b|f5862403-033b-404a-8898-b1d2141ee8ee",
+          ""
+        ],
+        [
+          "copper_edge_clearance|156497870|87745988|3e918d93-271f-4019-9245-f5b43df6e52f|bc30c8e1-8f15-43fd-86e7-1f880ffed68c",
+          ""
+        ],
+        [
+          "copper_edge_clearance|156943000|86169000|589e1920-7519-435d-9dd2-1632aa8fd9c5|e83b6fa0-4475-4ddb-81b4-58fbd5ce081e",
+          ""
+        ],
+        [
+          "copper_edge_clearance|162133000|49159000|b9ee7afb-d251-4eb9-91b0-42e8781f535e|877eca72-4c9e-4f21-990b-d902ffb51ca8",
+          ""
+        ],
+        [
+          "copper_edge_clearance|162578129|47582011|c5887e04-9184-4b2d-8c55-d88779a23180|0411b464-0578-4ba3-88e1-09fe8f836896",
+          ""
+        ],
+        [
+          "copper_edge_clearance|162820000|67155000|4c6603b7-1bb0-40c1-a56c-e30849d4dafe|b66fd1b7-a596-45de-a1b1-c55358ee267e",
+          ""
+        ],
+        [
+          "copper_edge_clearance|162820000|68245000|4c8e356b-958d-45de-8b2f-0d607ee3b2ea|059256bd-21ce-4567-91a7-2f2352f133d4",
+          ""
+        ],
+        [
+          "copper_edge_clearance|162975000|105175000|5a740228-35c3-47cf-b19b-f4b3e381d40b|1ed04cf3-8678-45c7-8117-740d34605a2d",
+          ""
+        ],
+        [
+          "copper_edge_clearance|163486066|106576655|5976af07-0f53-4aa5-a5c0-7c3ecc412fb0|4c21775d-dce1-4e94-aadb-3184f10fa0f7",
+          ""
+        ],
+        [
+          "copper_edge_clearance|166197870|47582011|dfe74e96-6084-4e21-9f80-3118b0b8d41f|bb07de1f-fb38-4e86-9f87-9a3bdff24ee4",
+          ""
+        ],
+        [
+          "copper_edge_clearance|166643000|49159000|5c2bd09a-2518-4a3d-922d-bcf6b3d58168|eddb8390-2a29-4d35-9ed7-23efb5c49141",
+          ""
+        ],
+        [
+          "copper_edge_clearance|166884870|66668011|fcd5f080-b7f3-4a4a-ab8f-bfd9d67d11d3|5bca0a80-1859-4870-b791-ffba45a00d64",
+          ""
+        ],
+        [
+          "copper_edge_clearance|167330000|68245000|f48721ce-bcc9-4ee2-96f0-1c70709bd9e9|92d218c9-5243-4cc4-83b0-620e2641b83b",
+          ""
+        ],
+        [
+          "copper_edge_clearance|167470000|142905000|e694e4d6-7efa-432c-8563-79b3875a4d29|5db03466-cb76-46ae-a2df-539c20fed4a2",
+          ""
+        ],
+        [
+          "copper_edge_clearance|167470000|143995000|4d3c5e27-89f6-43c1-9a6b-61153748310e|1bf21df0-c050-404e-83fe-253cbe60baa3",
+          ""
+        ],
+        [
+          "copper_edge_clearance|167485000|105175000|8f80ac99-cba8-48e7-85d4-7a8c0cbf51d4|840d0568-4ba0-4e2d-bb9e-226bd6d98498",
+          ""
+        ],
+        [
+          "copper_edge_clearance|167485000|106265000|a1b64693-b176-4243-a57e-b4ead7ca5e7c|3c088fe3-4a98-4ec1-86c8-009f44ad3db9",
+          ""
+        ],
+        [
+          "copper_edge_clearance|167720000|125635000|cc0f9c01-4b3b-4578-998d-01f395ed14f2|30baacb3-bcbb-4f4e-a236-f8744123bded",
+          ""
+        ],
+        [
+          "copper_edge_clearance|168231066|124233345|eb67acd6-679b-4b45-b8f1-b339e1d5a4aa|8bc19d74-4794-443f-bc44-ab9d60c7aa90",
+          ""
+        ],
+        [
+          "copper_edge_clearance|171558000|86219000|2c5891e3-0a37-4b94-931b-fb77f4899252|2712c759-6c25-495d-b4e1-86eb94a9d301",
+          ""
+        ],
+        [
+          "copper_edge_clearance|171784870|124058011|5e50beb2-8350-4a77-86cc-5b2ff5ae6637|c50ee800-2d41-4ca6-8b0b-cd42214abe2a",
+          ""
+        ],
+        [
+          "copper_edge_clearance|171980000|142905000|755d9d3f-6f36-4007-8424-67d82daedd29|65543c34-4fb1-4109-ab6f-469c9a32fe31",
+          ""
+        ],
+        [
+          "copper_edge_clearance|171980000|143995000|86209931-2559-471e-a8c5-c02977e73d5c|1462038a-4af5-44fa-a243-c1ed5000f053",
+          ""
+        ],
+        [
+          "copper_edge_clearance|172003129|87795988|4620dc1f-0338-42b0-9937-5a3232141761|c4ee5c29-13d7-464e-95ca-115302180dc3",
+          ""
+        ],
+        [
+          "copper_edge_clearance|172230000|125635000|38ce7338-b235-4ab7-bc07-dfda26da0153|9e5352fd-b01a-4ccf-aab7-124f4a11e3b3",
+          ""
+        ],
+        [
+          "copper_edge_clearance|176068000|86219000|4f9355cb-d511-4980-9516-5fba56b56ee9|cd00402c-bac6-4973-bc09-ee23a625d233",
+          ""
+        ],
+        [
+          "copper_edge_clearance|176068000|87309000|79c44226-052a-4014-885a-8bb8ce73520c|a81d7858-0bfb-4fec-987a-b0d073c5b159",
+          ""
+        ],
+        [
+          "copper_edge_clearance|181703129|47532011|9c601954-554c-40ba-86b1-dec9f573579b|e90299e7-11dd-4e62-b087-87bc407bfe29",
+          ""
+        ],
+        [
+          "copper_edge_clearance|181703129|49595988|51e26d36-956d-4b67-a445-19c20545c98f|2c94339d-0e91-40a9-ab4f-2a687a08159e",
+          ""
+        ],
+        [
+          "copper_edge_clearance|181720000|67055000|a7e48d45-453b-4112-ba3e-27e29651a733|186a838f-1ca4-4f8f-af2d-64e65c332165",
+          ""
+        ],
+        [
+          "copper_edge_clearance|181720000|68145000|08c18548-c765-4817-b42e-cc906aa5f136|c569a179-722a-4893-81a2-5d43c9a42419",
+          ""
+        ],
+        [
+          "copper_edge_clearance|182070000|105205000|12c8551b-ea07-40fe-ac29-b4a9dd95e830|59e9eff7-3a49-49fa-a6a7-ac33f831869d",
+          ""
+        ],
+        [
+          "copper_edge_clearance|182070000|106295000|6baef9fe-1536-4782-be00-4bec439ca36c|2c9f01b7-0806-4461-b949-94622d45e97a",
+          ""
+        ],
+        [
+          "copper_edge_clearance|185322870|47532011|c2c7edba-e338-44f4-9018-d7d557a3a962|06574e55-4629-4378-b3aa-9404016f7e23",
+          ""
+        ],
+        [
+          "copper_edge_clearance|185768000|49109000|0ff93760-5220-4499-99cf-4d6c11b21314|fd112632-ae98-4678-bae4-d224766a7d56",
+          ""
+        ],
+        [
+          "copper_edge_clearance|186230000|67055000|46b43060-f6a0-4118-8e0f-48fbcaf40110|82fd037d-b2b3-4a65-bd7d-5d850e7e46ad",
+          ""
+        ],
+        [
+          "copper_edge_clearance|186230000|68145000|46b74270-4cee-4f66-b1f1-f1fd5936dcda|f6d2f6c3-8589-4cc5-af01-d0eafad00dcd",
+          ""
+        ],
+        [
+          "copper_edge_clearance|186470000|142805000|954c8b88-4c0d-4194-b907-2f116efdfca1|81c3b28b-c340-4c63-8d73-ceea2fdda11c",
+          ""
+        ],
+        [
+          "copper_edge_clearance|186470000|143895000|5de21994-82be-4148-b3e6-637d9139b6ee|edb31fcf-c437-45a3-b64e-1679c52de793",
+          ""
+        ],
+        [
+          "copper_edge_clearance|186580000|105205000|b64f0d5e-b186-43ad-a2e8-ad0071ab88ca|77089077-3630-4ee0-b759-cf65424ad035",
+          ""
+        ],
+        [
+          "copper_edge_clearance|186580000|106295000|1b57c114-562f-4dfb-9aed-2803543d7b00|00c3e1fe-2011-4508-bea9-55c4f33871a8",
+          ""
+        ],
+        [
+          "copper_edge_clearance|190433000|86069000|cd7bd54a-4a37-43ff-8fc7-0a9ec29ab630|caa76000-047e-42d2-9afd-54cd6546835e",
+          ""
+        ],
+        [
+          "copper_edge_clearance|190433000|87159000|8ce507db-94a8-4d9f-a0cb-89b8ef90dce9|c10d22cc-5e89-4a60-b769-16ba6b3db030",
+          ""
+        ],
+        [
+          "copper_edge_clearance|190534870|142318011|66f79c42-8eba-4f71-8b86-f212c0d3f8d9|6bb2c5b3-4ffe-43a0-9668-733869d7afbd",
+          ""
+        ],
+        [
+          "copper_edge_clearance|190534870|144381988|7938e9d4-f150-45cc-8cdf-be95a15d88e1|d489c507-d28f-4b0a-b1fd-17ca7f84325e",
+          ""
+        ],
+        [
+          "copper_edge_clearance|194943000|86069000|a9d8cdce-5d2a-487f-b539-678b30722efc|b552a89c-1807-4fb0-a633-045e9a497a73",
+          ""
+        ],
+        [
+          "copper_edge_clearance|194943000|87159000|a8846ae1-8a29-42e8-8e95-1f4d1fb10d0c|e58c1771-727e-4115-89b3-89c9e68dab95",
+          ""
+        ],
+        [
+          "copper_edge_clearance|199858000|49109000|b1b1347a-d705-4861-841e-dc4f3417d453|0d0b2863-1be5-4109-a34d-4214254f6648",
+          ""
+        ],
+        [
+          "copper_edge_clearance|200369066|47707345|e1f593ea-f4ba-42d8-bd05-aee83d2f7497|6b400085-8e95-4170-90d7-f9e06a22dc5f",
+          ""
+        ],
+        [
+          "copper_edge_clearance|204368000|48019000|f0361d10-8b59-4ac3-84b7-9e99e686f04c|f6ed11d3-840f-4180-b870-f0af17c02bd1",
+          ""
+        ],
+        [
+          "copper_edge_clearance|204368000|49109000|41d5220f-70a3-4855-a0df-d8ebb4b65d8a|98a76867-ccd5-49dd-8f16-368708ca62e1",
+          ""
+        ],
+        [
+          "copper_edge_clearance|207233000|124569000|376d9138-257b-421a-935a-0088597b3938|84cf7df0-ab2d-4b05-a1a1-833caef8e696",
+          ""
+        ],
+        [
+          "copper_edge_clearance|207744066|125970655|ce2e9ef8-95f8-4c04-b8f7-27af61fac3fa|fdcfa042-a6ed-413b-a3db-edc5669324fc",
+          ""
+        ],
+        [
+          "copper_edge_clearance|210745000|104676500|d6941863-2655-4bfc-b83b-45726819d30e|d884e2b8-2b1d-4a44-8cdf-a5eb9fdbbdba",
+          ""
+        ],
+        [
+          "copper_edge_clearance|210745000|105766500|eafd71c7-1692-4816-853c-ea77a269b1b2|3ca036db-539b-4d0a-ae87-b6d22c417d91",
+          ""
+        ],
+        [
+          "copper_edge_clearance|211743000|124569000|674ca8f5-0f94-47d8-b34a-7ccafd334c9b|3f6e806b-3c9e-4f8b-a5c8-24e00d07ef17",
+          ""
+        ],
+        [
+          "copper_edge_clearance|211743000|125659000|0d871e2a-74d2-42f5-a79e-840177dfbb2d|a69d08c6-1e6d-41b3-9f2a-4ac057e31f7d",
+          ""
+        ],
+        [
+          "copper_edge_clearance|212045000|66945000|bc78acd3-e397-442e-9026-6e812648a8e2|57bddb64-1d03-4bb6-837f-5f0fa0f694b2",
+          ""
+        ],
+        [
+          "copper_edge_clearance|212045000|68035000|d40df50d-0e24-4239-b5fd-8d368094562f|e9af3a2f-6f31-4d99-9275-0e6a9dc91839",
+          ""
+        ],
+        [
+          "copper_edge_clearance|214558000|87109000|02a9a6de-387e-4dce-ac22-784a971ed4d5|4329bbf4-4e3b-464d-8031-cb836b5f344f",
+          ""
+        ],
+        [
+          "copper_edge_clearance|215069066|85707345|92b4ea19-54aa-4ecf-bb1d-e43dcc232808|9eb5d284-0ab3-4ad6-a810-f333c9707886",
+          ""
+        ],
+        [
+          "copper_edge_clearance|215255000|104676500|ff05f90c-2a82-4a9b-aa43-3201b5ab19f7|facf33b5-1f94-4a9f-b565-0b990c7f83a2",
+          ""
+        ],
+        [
+          "copper_edge_clearance|215255000|105766500|8b850bc9-4c32-47cb-9875-a06de1686b15|f0030f09-8bf4-4fb5-9efd-c8ecd160603a",
+          ""
+        ],
+        [
+          "copper_edge_clearance|216555000|66945000|b46595b4-0cec-45ea-9880-5f5b12ade947|dd384fec-1af4-401c-94ac-221c5ee5cf10",
+          ""
+        ],
+        [
+          "copper_edge_clearance|216555000|68035000|e7dc5e3e-2e78-42f4-ae6c-49a08617de56|e2ad05b4-0c1f-4476-8498-c0c8cc11dfea",
+          ""
+        ],
+        [
+          "copper_edge_clearance|218622870|87595988|e871aba2-598c-4a6f-a7a1-489d22dd2128|269310d2-c0e5-4093-8bae-85759c37eb6f",
+          ""
+        ],
+        [
+          "copper_edge_clearance|219068000|86019000|e0187ccb-f571-4012-b37c-b20db765b2e3|b9ba2a1b-95d9-4ceb-827b-88ec8ff6676b",
+          ""
+        ],
+        [
+          "copper_edge_clearance|219944066|47857345|3338a0f3-cedc-4036-ac6b-92b0458ca23b|4018e0d5-d795-4a5f-93e9-ca882d880027",
+          ""
+        ],
+        [
+          "copper_edge_clearance|219944066|49570655|928db62b-5aa7-4d17-b294-c05f6c0c73c2|66265531-d92b-4492-a60e-0e375828fe95",
+          ""
+        ],
+        [
+          "copper_edge_clearance|223943000|48169000|ced050a2-8c21-45d8-9d2a-c745695009db|48920b03-a394-43e0-8c1e-df9d6ec4e352",
+          ""
+        ],
+        [
+          "copper_edge_clearance|223943000|49259000|7c91ce08-2534-4eae-8d76-393b2aa9ec9d|97043799-824f-4a41-9d2a-a6c2a3b1a0c8",
+          ""
+        ],
+        [
+          "copper_edge_clearance|86350000|106515000|7f1a3ffd-2969-4441-8d75-35ef44b1bf54|ec7de0c0-4331-4964-bc3a-b771a0a6425a",
+          ""
+        ],
+        [
+          "copper_edge_clearance|86620000|66955000|b572f803-c3ac-4b46-b159-cbca71f9dc70|558eb8e5-f034-4d1b-8461-ccd21f509c53",
+          ""
+        ],
+        [
+          "copper_edge_clearance|86620000|68045000|7ef0731a-db44-4d85-9835-1f056445369c|55dce4ce-f7b8-4947-b73e-e0e228c9e27f",
+          ""
+        ],
+        [
+          "copper_edge_clearance|86861066|105113345|727318cf-3bd1-4840-9443-5973a346ece7|ed306716-666e-4e93-bfc1-0812f20b5dfa",
+          ""
+        ],
+        [
+          "copper_edge_clearance|90414870|107001988|c451d52c-0e0d-42e0-90bd-4fa490f6bd97|18045bf1-e53d-47eb-961b-b1f2e82ae050",
+          ""
+        ],
+        [
+          "copper_edge_clearance|90860000|105425000|47f0985e-0590-4dcd-b89c-e907aed05041|64f45938-30d8-41fa-a9e3-dcac27572da4",
+          ""
+        ],
+        [
+          "copper_edge_clearance|91130000|66955000|dd8ac1c9-1e7c-42bc-9824-b217fd87a9bb|283c3e13-3d4d-4306-901c-ee9697950279",
+          ""
+        ],
+        [
+          "copper_edge_clearance|91130000|68045000|75f2b9d9-e789-4ab1-965a-b0faeddb744c|ad1a33be-663c-475f-9c22-f37dfa7f7bfc",
+          ""
+        ],
+        [
+          "copper_edge_clearance|91595000|124495000|f403edd0-8644-493d-b94a-72afc2ac08ef|f5a4cd73-d266-46f6-89c7-8a101aa9a5f3",
+          ""
+        ],
+        [
+          "copper_edge_clearance|91595000|125585000|b655864e-d043-4426-a615-adea9abfaa6e|a061740b-04ac-4355-b648-a4c2b554dc75",
+          ""
+        ],
+        [
+          "copper_edge_clearance|95333000|86269000|1e208226-378d-4798-97aa-df24896fc190|a39ff134-f766-4b9b-81e4-4b8643147b7e",
+          ""
+        ],
+        [
+          "copper_edge_clearance|95333000|87359000|a06a0700-e689-4893-b6bd-f25b44fd3bd2|6434c9dd-2e9b-4b22-bd14-024a6cea273b",
+          ""
+        ],
+        [
+          "copper_edge_clearance|96105000|124495000|4c039c05-879a-442e-94d6-6fd6a9f24f9e|75d04d8f-57b9-44a4-bde2-35f81f00a1fa",
+          ""
+        ],
+        [
+          "copper_edge_clearance|96105000|125585000|a72dc3a9-e44a-4315-9381-048655dcb774|29e5de91-0740-414f-bcaf-3bf41ae160ee",
+          ""
+        ],
+        [
+          "copper_edge_clearance|99843000|86269000|5b77e9ae-d7a7-47a4-9869-94bd483692c9|57a65bbb-906e-4ab6-958c-5e60f1849ce7",
+          ""
+        ],
+        [
+          "copper_edge_clearance|99843000|87359000|5a92f713-f9bc-4bb1-b991-78c5c517f544|4f1759b0-bb99-4600-ad00-2bc6912c48c3",
+          ""
+        ]
+      ],
+      "meta": {
+        "version": 2
+      },
+      "rule_severities": {
+        "annular_width": "error",
+        "clearance": "error",
+        "connection_width": "warning",
+        "copper_edge_clearance": "error",
+        "copper_sliver": "warning",
+        "courtyards_overlap": "error",
+        "creepage": "error",
+        "diff_pair_gap_out_of_range": "error",
+        "diff_pair_uncoupled_length_too_long": "error",
+        "drill_out_of_range": "error",
+        "duplicate_footprints": "warning",
+        "extra_footprint": "warning",
+        "footprint": "error",
+        "footprint_filters_mismatch": "ignore",
+        "footprint_symbol_field_mismatch": "warning",
+        "footprint_symbol_mismatch": "warning",
+        "footprint_type_mismatch": "ignore",
+        "hole_clearance": "error",
+        "hole_to_hole": "warning",
+        "holes_co_located": "warning",
+        "invalid_outline": "error",
+        "isolated_copper": "warning",
+        "item_on_disabled_layer": "error",
+        "items_not_allowed": "error",
+        "length_out_of_range": "error",
+        "lib_footprint_issues": "warning",
+        "lib_footprint_mismatch": "warning",
+        "malformed_courtyard": "error",
+        "microvia_drill_out_of_range": "error",
+        "mirrored_text_on_front_layer": "warning",
+        "missing_courtyard": "ignore",
+        "missing_footprint": "warning",
+        "missing_tuning_profile": "warning",
+        "net_conflict": "warning",
+        "nonmirrored_text_on_back_layer": "warning",
+        "npth_inside_courtyard": "error",
+        "padstack": "warning",
+        "pth_inside_courtyard": "error",
+        "shorting_items": "error",
+        "silk_edge_clearance": "warning",
+        "silk_over_copper": "warning",
+        "silk_overlap": "warning",
+        "skew_out_of_range": "error",
+        "solder_mask_bridge": "error",
+        "starved_thermal": "error",
+        "text_height": "warning",
+        "text_on_edge_cuts": "error",
+        "text_thickness": "warning",
+        "through_hole_pad_without_hole": "error",
+        "too_many_vias": "error",
+        "track_angle": "error",
+        "track_dangling": "warning",
+        "track_not_centered_on_via": "ignore",
+        "track_on_post_machined_layer": "error",
+        "track_segment_length": "error",
+        "track_width": "error",
+        "tracks_crossing": "error",
+        "tuning_profile_track_geometries": "ignore",
+        "unconnected_items": "error",
+        "unresolved_variable": "error",
+        "via_dangling": "warning",
+        "zones_intersect": "error"
+      },
+      "rules": {
+        "max_error": 0.005,
+        "min_clearance": 0.0,
+        "min_connection": 0.0,
+        "min_copper_edge_clearance": 0.5,
+        "min_groove_width": 0.0,
+        "min_hole_clearance": 0.25,
+        "min_hole_to_hole": 0.25,
+        "min_microvia_diameter": 0.2,
+        "min_microvia_drill": 0.1,
+        "min_resolved_spokes": 2,
+        "min_silk_clearance": 0.0,
+        "min_text_height": 0.8,
+        "min_text_thickness": 0.08,
+        "min_through_hole_diameter": 0.3,
+        "min_track_width": 0.15,
+        "min_via_annular_width": 0.1,
+        "min_via_diameter": 0.5,
+        "solder_mask_to_copper_clearance": 0.0,
+        "use_height_for_length_calcs": true
+      },
+      "teardrop_options": [
+        {
+          "td_onpthpad": true,
+          "td_onroundshapesonly": false,
+          "td_onsmdpad": true,
+          "td_ontrackend": false,
+          "td_onvia": true
+        }
+      ],
+      "teardrop_parameters": [
+        {
+          "td_allow_use_two_tracks": true,
+          "td_curve_segcount": 0,
+          "td_enabled": false,
+          "td_height_ratio": 1.0,
+          "td_length_ratio": 0.5,
+          "td_maxheight": 2.0,
+          "td_maxlen": 1.0,
+          "td_on_pad_in_zone": false,
+          "td_target_name": "td_round_shape",
+          "td_width_to_size_filter_ratio": 0.9
+        },
+        {
+          "td_allow_use_two_tracks": true,
+          "td_curve_segcount": 0,
+          "td_enabled": false,
+          "td_height_ratio": 1.0,
+          "td_length_ratio": 0.5,
+          "td_maxheight": 2.0,
+          "td_maxlen": 1.0,
+          "td_on_pad_in_zone": false,
+          "td_target_name": "td_rect_shape",
+          "td_width_to_size_filter_ratio": 0.9
+        },
+        {
+          "td_allow_use_two_tracks": true,
+          "td_curve_segcount": 0,
+          "td_enabled": false,
+          "td_height_ratio": 1.0,
+          "td_length_ratio": 0.5,
+          "td_maxheight": 2.0,
+          "td_maxlen": 1.0,
+          "td_on_pad_in_zone": false,
+          "td_target_name": "td_track_end",
+          "td_width_to_size_filter_ratio": 0.9
+        }
+      ],
+      "track_widths": [],
+      "tuning_pattern_settings": {
+        "diff_pair_defaults": {
+          "corner_radius_percentage": 80,
+          "corner_style": 1,
+          "max_amplitude": 1.0,
+          "min_amplitude": 0.2,
+          "single_sided": false,
+          "spacing": 1.0
+        },
+        "diff_pair_skew_defaults": {
+          "corner_radius_percentage": 80,
+          "corner_style": 1,
+          "max_amplitude": 1.0,
+          "min_amplitude": 0.2,
+          "single_sided": false,
+          "spacing": 0.6
+        },
+        "single_track_defaults": {
+          "corner_radius_percentage": 80,
+          "corner_style": 1,
+          "max_amplitude": 1.0,
+          "min_amplitude": 0.2,
+          "single_sided": false,
+          "spacing": 0.6
+        }
+      },
+      "via_dimensions": [],
+      "zones_allow_external_fillets": false
+    },
+    "ipc2581": {
+      "bom_rev": "",
+      "dist": "",
+      "distpn": "",
+      "internal_id": "",
+      "mfg": "",
+      "mpn": "",
+      "sch_revision": ""
+    },
+    "layer_pairs": [],
+    "layer_presets": [],
+    "viewports": []
+  },
+  "boards": [],
+  "component_class_settings": {
+    "assignments": [],
+    "meta": {
+      "version": 0
+    },
+    "sheet_component_classes": {
+      "enabled": false
+    }
+  },
+  "cvpcb": {
+    "equivalence_files": []
+  },
+  "erc": {
+    "erc_exclusions": [],
+    "meta": {
+      "version": 0
+    },
+    "pin_map": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        2
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        1,
+        1,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        2,
+        1,
+        2,
+        0,
+        0,
+        1,
+        0,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        0,
+        2,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        2,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        2,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        2,
+        0,
+        0,
+        2
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    ],
+    "rule_severities": {
+      "bus_definition_conflict": "error",
+      "bus_entry_needed": "error",
+      "bus_to_bus_conflict": "error",
+      "bus_to_net_conflict": "error",
+      "different_unit_footprint": "error",
+      "different_unit_net": "error",
+      "duplicate_reference": "error",
+      "duplicate_sheet_names": "error",
+      "endpoint_off_grid": "warning",
+      "extra_units": "error",
+      "field_name_whitespace": "warning",
+      "footprint_filter": "ignore",
+      "footprint_link_issues": "warning",
+      "four_way_junction": "ignore",
+      "ground_pin_not_ground": "warning",
+      "hier_label_mismatch": "error",
+      "isolated_pin_label": "warning",
+      "label_dangling": "error",
+      "label_multiple_wires": "warning",
+      "lib_symbol_issues": "warning",
+      "lib_symbol_mismatch": "warning",
+      "missing_bidi_pin": "warning",
+      "missing_input_pin": "warning",
+      "missing_power_pin": "error",
+      "missing_unit": "warning",
+      "multiple_net_names": "warning",
+      "net_not_bus_member": "warning",
+      "no_connect_connected": "warning",
+      "no_connect_dangling": "warning",
+      "pin_not_connected": "error",
+      "pin_not_driven": "error",
+      "pin_to_pin": "warning",
+      "power_pin_not_driven": "error",
+      "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
+      "similar_label_and_power": "warning",
+      "similar_labels": "warning",
+      "similar_power": "warning",
+      "simulation_model_issue": "ignore",
+      "single_global_label": "ignore",
+      "stacked_pin_name": "warning",
+      "unannotated": "error",
+      "unconnected_wire_endpoint": "warning",
+      "undefined_netclass": "error",
+      "unit_value_mismatch": "error",
+      "unresolved_variable": "error",
+      "wire_dangling": "error"
+    }
+  },
+  "libraries": {
+    "pinned_footprint_libs": [],
+    "pinned_symbol_libs": []
+  },
+  "meta": {
+    "filename": "right-half-pcbfinished.kicad_pro",
+    "version": 3
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Default",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2147483647,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.2,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6
+      }
+    ],
+    "meta": {
+      "version": 5
+    },
+    "net_colors": {},
+    "netclass_assignments": {},
+    "netclass_patterns": []
+  },
+  "pcbnew": {
+    "last_paths": {
+      "gencad": "",
+      "idf": "",
+      "netlist": "",
+      "plot": "../../Downloads/gerbersrighthalfpcbfinisshed/",
+      "pos_files": "",
+      "specctra_dsn": "",
+      "step": "../../Downloads/right-half-pcbfinished.step",
+      "svg": "",
+      "vrml": ""
+    },
+    "page_layout_descr_file": ""
+  },
+  "schematic": {
+    "annotate_start_num": 0,
+    "annotation": {
+      "method": 0,
+      "sort_order": 0
+    },
+    "bom_export_filename": "${PROJECTNAME}.csv",
+    "bom_fmt_presets": [],
+    "bom_fmt_settings": {
+      "field_delimiter": ",",
+      "keep_line_breaks": false,
+      "keep_tabs": false,
+      "name": "CSV",
+      "ref_delimiter": ",",
+      "ref_range_delimiter": "",
+      "string_delimiter": "\""
+    },
+    "bom_presets": [],
+    "bom_settings": {
+      "exclude_dnp": false,
+      "fields_ordered": [
+        {
+          "group_by": false,
+          "label": "Reference",
+          "name": "Reference",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Qty",
+          "name": "${QUANTITY}",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "Value",
+          "name": "Value",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "DNP",
+          "name": "${DNP}",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "Exclude from BOM",
+          "name": "${EXCLUDE_FROM_BOM}",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "Exclude from Board",
+          "name": "${EXCLUDE_FROM_BOARD}",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "Exclude from Simulation",
+          "name": "${EXCLUDE_FROM_SIM}",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "Exclude from Position Files",
+          "name": "${EXCLUDE_FROM_POS_FILES}",
+          "show": true
+        },
+        {
+          "group_by": true,
+          "label": "Footprint",
+          "name": "Footprint",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Datasheet",
+          "name": "Datasheet",
+          "show": true
+        }
+      ],
+      "filter_string": "",
+      "group_symbols": true,
+      "include_excluded_from_bom": true,
+      "name": "Default Editing",
+      "sort_asc": true,
+      "sort_field": "Referentie"
+    },
+    "bus_aliases": {},
+    "connection_grid_size": 50.0,
+    "drawing": {
+      "dashed_lines_dash_length_ratio": 12.0,
+      "dashed_lines_gap_length_ratio": 3.0,
+      "default_line_thickness": 6.0,
+      "default_text_size": 50.0,
+      "field_names": [],
+      "hop_over_size_choice": 0,
+      "intersheets_ref_own_page": false,
+      "intersheets_ref_prefix": "",
+      "intersheets_ref_short": false,
+      "intersheets_ref_show": false,
+      "intersheets_ref_suffix": "",
+      "junction_size_choice": 3,
+      "label_size_ratio": 0.375,
+      "operating_point_overlay_i_precision": 3,
+      "operating_point_overlay_i_range": "~A",
+      "operating_point_overlay_v_precision": 3,
+      "operating_point_overlay_v_range": "~V",
+      "overbar_offset_ratio": 1.23,
+      "pin_symbol_size": 25.0,
+      "text_offset_ratio": 0.15
+    },
+    "legacy_lib_dir": "",
+    "legacy_lib_list": [],
+    "meta": {
+      "version": 1
+    },
+    "page_layout_descr_file": "",
+    "plot_directory": "",
+    "reuse_designators": true,
+    "subpart_first_id": 65,
+    "subpart_id_separator": 0,
+    "top_level_sheets": [
+      {
+        "filename": "right-half-pcbfinished.kicad_sch",
+        "name": "Hoofdblad",
+        "uuid": "3be3b86f-f148-4c67-b367-2332c3d7138e"
+      }
+    ],
+    "used_designators": "D1-26,D28-34,D36-42,D44-79,J1,R1,RZ1,SW1-26,SW28-29,SW31-34,SW36-41",
+    "variants": []
+  },
+  "sheets": [
+    [
+      "3be3b86f-f148-4c67-b367-2332c3d7138e",
+      "Hoofdblad"
+    ]
+  ],
+  "text_variables": {},
+  "tuning_profiles": {
+    "meta": {
+      "version": 0
+    },
+    "tuning_profiles_impedance_geometric": []
+  }
+}
