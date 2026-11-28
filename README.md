@@ -3,7 +3,7 @@ a split keyboard i made a split keyboard with no hotswap
 <img width="1192" height="902" alt="Schermafbeelding 2026-11-28 165651" src="https://github.com/user-attachments/assets/b015138d-0140-4a9d-aee4-aa560ab05d64" />
 <img width="1271" height="894" alt="Schermafbeelding 2026-11-28 165637" src="https://github.com/user-attachments/assets/a6b521e4-7f44-4c3b-80ff-07dd00fb9106" />
 
-as you vna see here and it took 6 hours to make the pcbs because especially after the switches the leeds where crazy to dobut i did it but still next time i would want a hotswap and better edges 
+as you ca see here and it took 6 hours to make the pcbs because especially after the switches the leds where crazy to route but i did it but still next time i would want a hotswap and better edges 
 
 <img width="878" height="659" alt="Schermafbeelding 2026-11-28 165603" src="https://github.com/user-attachments/assets/c52a467f-e369-49bc-afff-8c3c13948c47" />
 
