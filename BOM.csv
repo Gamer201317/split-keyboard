@@ -1,27 +1,18 @@
 Part,Type,Quantity,Unit price (EUR),Line total (EUR),Link,Vendor,Funding,Notes
-rp2040 zero,Part,2,5.00,10.00,https://www.tinytronics.nl/en/development-boards/microcontroller-boards/others/waveshare-rp2040-zero,tinytronics,Grant,the mcu
-ef curry switches,Part,2,4.95,9.90,https://minokeys.com/search?q=Kailh+Super+Speed&options%5Bprefix%5D=last,minokeys,Grant,part of the switches
-kailh Super Speed,Part,10,0.36,3.60,https://www.maxgaming.com/en/switches/super-speed-silver-v2-linear-switch,maxgaming,Grant,the fast switches
-HOOYA PJ-320E,Part,5,0.1204,0.60,https://www.lcsc.com/product-detail/C2939183.html,lcsc,Grant,the trrs conector
-TRRS cable,Part,1,3.72,3.72,https://nl.aliexpress.com/item/1005010673812376.html?algo_exp_id=b71743fb-58c1-465d-aa70-0a824022a460-2&pdp_ext_f=%7B%22order%22%3A%2259%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D&pdp_npi=6%40dis%21EUR%214.02%213.72%21%21%214.31%213.99%21%4021039eb717954609360438663e0dd5%2112000053151447380%21sea%21NL%210%21X%211%210%21n_tag%3A-29919%3Bd%3Af5dab9f0%3Bm03_new_user%3A-29895&curPageLogUid=JvNXk7DIjqxC&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005010673812376%7C_p_origin_prod%3A,aliexpress,Grant,the aliexpress eu tax will be killing
-stabilizers,Part,1,3.14,3.14,https://nl.aliexpress.com/item/1005006879219327.html?spm=a2g0o.cart.0.0.7f1861d70OutGo&mp=1&pdp_npi=6%40dis%21EUR%21EUR+3.50%21EUR+3.13%21%21EUR+3.06%21%21%21%400b0fe08917954651977963988e0e54%2112000038600569864%21ct%21NL%217559597705%21%211%210%21&gatewayAdapt=glo2nld,aliexpress,Grant,the aliexpress eu tax will be killing
-o-rings,Part,1,3.49,3.49,https://www.amazon.nl/gp/product/B06W2LNZTD/ref=ox_sc_act_title_2?smid=A111ZR18PX26NO&psc=1,amazon,Grant,better sound
-keycaps,Part,1,22.99,2.99,https://www.amazon.nl/gp/product/B08WCLLLSR/ref=ox_sc_act_title_1?smid=AS5PCN0NFBXPY&psc=1,amazon,Grant,shine through
-usb extender,Part,2,3.14,6.28,https://nl.aliexpress.com/item/1005008425168238.html?spm=a2g0o.cart.0.0.387261d7QlT3bM&mp=1&pdp_npi=6%40dis%21EUR%21EUR+4.19%21EUR+3.14%21%21EUR+3.08%21%21%21%400b15832917957881696614590e0e5b%2112000045019479371%21ct%21NL%217559597705%21%212%210%21&gatewayAdapt=glo2nld,aliexpress,Grant,becuase the mcu placement is akward
-keyboard pads,Part,1,9.99,9.99,https://www.amazon.nl/gp/product/B0CWGJRZLP/ref=ox_sc_act_title_4?smid=A22GHGFVCKW2UP&th=1,amazon,Grant,better sound
-brass inserts,Part,1,8.69,8.69,https://www.amazon.nl/gp/product/B0G1H5QBSF/ref=ox_sc_act_title_5?smid=A3CL7XI73GCBV0&psc=1,amazon,Grant,to screw evrything in
-space keycaps,Part,1,6.09,6.09,https://nl.aliexpress.com/item/1005007585281697.html?spm=a2g0o.cart.0.0.387261d7QlT3bM&mp=1&pdp_npi=6%40dis%21EUR%21EUR+6.78%21EUR+6.09%21%21EUR+5.97%21%21%21%400b15832917957881696614590e0e5b%2112000041398778703%21ct%21NL%217559597705%21%211%210%21&gatewayAdapt=glo2nld,aliexpress,Grant,"the keycaps set does not include 2,75 u spaces"
-pcb left,Part,1,12.90,12.90,https://cart.jlcpcb.com/quote?stencilLayer=2&stencilWidth=100&stencilLength=100&stencilCounts=5&plateType=1,jlcpcb,Grant,the left pcb
-pcb right,Part,1,12.20,12.20,https://cart.jlcpcb.com/quote?rand=0.6012245261858002,jlcpcb,Grant,the right pcb
-SK6812MINI-E,Part,90,0.0601,5.41,https://www.lcsc.com/product-detail/C5149201.html,lcsc,Grant,the leds
-1N4148TR,Part,100,0.0159,1.59,https://www.lcsc.com/product-detail/C84410.html,lcsc,Grant,the diodes
-shipping amazon,Shipping,1,5.50,5.50,https://www.amazon.nl/cart?ref_=ox_ewc_ret_gtc_dsk_nl,amazon,Grant,shipping
-shipping aliexpres,Shipping,1,5.44,29.68,"https://www.aliexpress.com/p/trade/confirm.html?availableProductShopcartIds=30016253849919,30016253865162,30016238288220,30016187216893&aeOrderFrom=main_shopcart&intentionalPayMethod=&curPageLogUid=1795877459347_AMKzjd&spm=a2g0o.cart.0.0",aliexpress,Grant,shipping is not that bad
-jlcpcb,Shipping,1,15.23,15.23,https://jlcpcb.com/,jlcpcb,Grant,shipping
-tax aliexpres,Tax or fee,1,24.35,24.35,"https://www.aliexpress.com/p/trade/confirm.html?availableProductShopcartIds=30016253849919,30016253865162,30016238288220,30016187216893&aeOrderFrom=main_shopcart&intentionalPayMethod=&curPageLogUid=1795877459347_AMKzjd&spm=a2g0o.cart.0.0",aliexpress,Grant,the eu tax is very bad
-tax jlcpcb,Tax or fee,1,13.10,13.10,https://jlcpcb.com/,jlcpcb,Grant,tax en customs duties
-YAGEO RC0603FR-07330RL resistor,Part,100,0.0023,0.23,https://www.lcsc.com/product-detail/C105881.html,lcsc,Grant,the resistor for the leds
-lcsc shipping,Shipping,1,12.05,12.05,https://www.lcsc.com/checkout,lcsc,Grant,lcsc shipping
-lcsc tax,Tax or fee,1,20.00,20.00,https://www.lcsc.com/checkout,lcsc,Grant,lscs tax
-maxgaming shiping,Part,1,6.99,6.99,https://www.maxgaming.com/shop#,maxgaming,Grant,maxgaming shipping
-Total,,,,227.72,,,,
+rp 2040 zero,Part,2,5.00,10.00,https://www.tinytronics.nl/nl/development-boards/microcontroller-boards/overige/waveshare-rp2040-zero,tinytronics,Grant,
+diode,Part,1,5.00,5.00,https://www.tinytronics.nl/nl/componenten/diodes/diode-set-100-stuks,tinytronics,Grant,
+trrs conector,Part,2,0.50,1.00,https://www.tinytronics.nl/nl/kabels-en-connectoren/connectoren/audio/audio-jack-3.5mm-female-trrs-pj-313b,tinytronics,Paying myself,
+trrs cable,Part,2,1.20,2.40,https://www.tinytronics.nl/nl/kabels-en-connectoren/connectoren/audio/audio-jack-3.5mm-male-trrs-plastic-15mm,tinytronics,Paying myself,
+ef curry switches,Part,85,0.23,19.55,https://qwertykey.eu/products/gateron-ef-curry,qwertykey,Grant,
+2u stabilizer,Part,6,1.49,8.94,https://splitkb.com/products/cherry-2u-pcb-mount-stabilizer?variant=30251873796173,splitkb,Grant,
+sk mini-e 6812 leds,Part,1,7.08,7.08,https://www.amazon.nl/-/en/gp/product/B0CW3BCVFF?psc=1,amazon,Grant,
+keycaps,Part,1,9.99,9.99,https://www.amazon.nl/-/en/gp/product/B0CW3BCVFF?psc=1,amazon,Grant,
+qwertykey shipping,Shipping,1,9.99,9.99,https://checkout.qwertykey.eu/checkouts/cn/hWNK1DkIdT1CLRQTMF7AZoBf/en-at?_cs=3s.amp&_r=AQABJFMPFSyDbrTfhl-6Ri4bPBYUlyO2MTZUIM_2j_L32XCQ72GA&rctx=AgABQ2dZSThvR3c3UkVTQmdqZ3pialFCZ1YBWS9nUY7Dxcae_7qaFyc,qwertykey,Grant,
+splitkb shipping,Shipping,1,5.95,5.95,https://splitkb.com/checkouts/cn/hWNK1A16quLcXEUCJfF5F7sU/en-nl?_r=AQAB5cHr3hEOufjM63rtmiejF0qSEW_dk6-UQaiATMDq8zYOstHQ,splitkb,Grant,
+splitkb,Tax or fee,1,2.80,2.80,https://splitkb.com/checkouts/cn/hWNK1A16quLcXEUCJfF5F7sU/en-nl?_r=AQAB5cHr3hEOufjM63rtmiejF0qSEW_dk6-UQaiATMDq8zYOstHQ,splitkb,Grant,
+amazon,Shipping,1,4.99,4.99,https://www.amazon.nl/-/en/cart,amazon,Grant,
+jlcpcb,PCB,1,23.13,23.13,https://cart.jlcpcb.com/quote?stencilLayer=2&stencilWidth=100&stencilLength=100&stencilCounts=5&plateType=1,jlcpcb,Grant,left and right
+jlcpcb,Shipping,1,15.36,15.36,https://cart.jlcpcb.com/shopcart/cart/,jlcpcb,Grant,
+jlcpcb,Tax or fee,1,13.08,13.08,https://cart.jlcpcb.com/shopcart/cart/,jlcpcb,Grant,
+Total,,,,139.26,,,,
+Grant total,,,,135.86,,,,
